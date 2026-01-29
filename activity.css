@@ -1,0 +1,16 @@
+.heading{
+    text-align: center;
+}
+.btn{
+    margin: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.d{
+    margin: auto;
+    width: 500px;
+    height: 100px;
+    text-align: center;
+    border: 1px solid black;
+}
